@@ -64,7 +64,7 @@ python3 -m unittest discover -s tests -v
 # Ran 9 tests ... OK
 ```
 
-The suite starts a real HTTP server on a free port and serves two fixtures: a clean page and a deliberately broken one. It asserts the exact findings for both, the exit codes, the JSON shape, the score ordering, the local-file mode, the 404 path, and that an unreachable host is reported rather than raised. CI runs it on Python 3.9, 3.11 and 3.12.
+The suite starts a real HTTP server on a free port and serves two fixtures: a clean page and a deliberately broken one. It asserts the exact findings for both, the exit codes, the JSON shape, the score ordering, the local-file mode, the 404 path, and that an unreachable host is reported rather than raised. CI runs it on Python 3.10, 3.11 and 3.12.
 
 ## Why not Lighthouse
 
